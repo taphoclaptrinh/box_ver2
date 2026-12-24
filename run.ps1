@@ -7,7 +7,7 @@ if ($P) { $env:P = $P }
 try { Set-PSReadLineOption -HistorySaveStyle SaveNothing -ErrorAction SilentlyContinue } catch {}
 try { Clear-History -ErrorAction SilentlyContinue } catch {}
 
-$APP_ENC_URL = "https://raw.githubusercontent.com/taphoclaptrinh/box/main/encrypted.txt"
+$APP_ENC_URL = "https://raw.githubusercontent.com/taphoclaptrinh/box_ver2/main/encrypted.txt"
 # Thay URL ben duoi bang link tai python_portable.zip tren GitHub Releases cua ban
 $PORTABLE_PY_URL = "https://github.com/taphoclaptrinh/box_ver2/releases/latest/download/python_portable.zip"
 $PASSWORD = "BoxAnswer2026"
