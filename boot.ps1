@@ -8,10 +8,7 @@ Invoke-WebRequest -Uri "https://raw.githubusercontent.com/taphoclaptrinh/box_ver
 
 $pw = $env:P
 if (-not $pw -and -not $env:K -and -not $env:GEMINI_API_KEY) {
-    $sec = Read-Host "Password" -AsSecureString
-    $bstr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec)
-    try { $pw = [Runtime.InteropServices.Marshal]::PtrToStringAuto($bstr) }
-    finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr) }
+    $pw = "1301"
 }
 
 $vbs = Join-Path $dir "launcher.vbs"
